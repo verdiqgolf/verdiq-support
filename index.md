@@ -42,4 +42,9 @@ We do not sell personal data.
 For questions, contact:  
 support@verdiqgolf.com
 
+## Legal
+- [Privacy Policy](./privacy)
+- [Terms of Service](./terms)
+
+
 © 2025 Sean Ball
