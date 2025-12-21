@@ -4,7 +4,7 @@ Welcome to Verdiq Golf support.
 
 If you need help with the Verdiq Golf app, please contact us:
 
-**Email:** verdiq.golf@gmail.com  
+**Email:**  support@verdiqgolf.com  
 We typically respond within 24 hours.
 
 ---
